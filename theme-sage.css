@@ -1,0 +1,42 @@
+/* Sage + cream theme. Load AFTER style.css. Delete the <link> to go back to the old colours.
+   Main colours: cream #E5E8CE and sage #789575. Dark green #2E4A2E is used only for small text and buttons so it stays readable. */
+:root,
+:root:not([data-theme="light"]),
+:root[data-theme="dark"]{
+  --bg:#E5E8CE;--ink:#2E4A2E;--head:#2E4A2E;--acc:#789575;--mute:#566B54;
+  --line:rgba(120,149,117,.45);--card:rgba(255,255,255,.4);
+  --btn:#2E4A2E;--onbtn:#E5E8CE;color-scheme:light;
+}
+body{background:var(--bg)}
+/* nav */
+.nav{background:rgba(229,232,206,.85);border-color:rgba(120,149,117,.55);color:#2E4A2E}
+.nav a{color:#2E4A2E}
+.nav .cta{background:#2E4A2E;color:#E5E8CE}
+/* hero */
+.hero{background:radial-gradient(circle at 85% 20%,rgba(120,149,117,.28),transparent 40%),#E5E8CE;color:#2E4A2E;border-radius:0}
+.hero h1{color:#789575}
+.hero h1 .serif{color:#2E4A2E}
+.hero p{color:#566B54}
+.pill{border-color:rgba(120,149,117,.7);color:#566B54}
+.btn{background:#2E4A2E;color:#E5E8CE}
+.btn.o{background:none;color:#2E4A2E;border:1px solid #2E4A2E}
+.strip,.strip div{border-color:rgba(120,149,117,.5)}
+.strip b{color:#2E4A2E}
+.strip span{color:#566B54}
+/* contact block */
+.contact{background:radial-gradient(circle at 50% 0%,rgba(120,149,117,.55),transparent 60%),#2c3f2c;color:#E5E8CE}
+.contact h2{color:#E5E8CE}
+.contact p{color:#cdd6b8}
+.contact .btn{background:#E5E8CE;color:#2E4A2E}
+.contact .btn.o{background:none;color:#E5E8CE;border-color:rgba(229,232,206,.55)}
+/* cards and media */
+.wcard .vid{background:#789575}
+.step em{color:#789575}
+
+
+.nav b{
+  font-family:"Syne",sans-serif;
+  font-weight:800;
+  font-size:24px;
+  letter-spacing:-.01em;
+}
